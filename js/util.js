@@ -161,10 +161,10 @@ function tie(href, label) { return `<a class="tie" href="${href}" title="This fi
 
 /* ============================================================
    Password gate — same pattern as the BPOS and 1100 demos.
-   Password: enduranceportal (case-sensitive). To change it, replace the
+   Demo access gate (client-side only — not a security control). To change the code, replace the
    hash below:  node -e "console.log(require('crypto').createHash('sha256').update('NEW').digest('hex'))"
    ============================================================ */
-const GATE_HASH = 'ac90f728eed6e93794b7c08e9b4bdb92f43b1442d9dac792443c07983ca221de';
+const GATE_HASH = '178eafee2882646acc3a0ce6295ddb3db5aa82ae20425614307ba702455958d6';
 const GATE_KEY = 'wv_unlocked';
 function isUnlocked() { try { return sessionStorage.getItem(GATE_KEY) === '1'; } catch (e) { return false; } }
 async function _sha256(s) {
