@@ -177,7 +177,7 @@ function render() {
 
   document.getElementById('root').innerHTML =
     wallNotice() +
-    hero('Billing &amp; e-billing — ' + M.asOfLabel,
+    hero('Billing & e-billing — ' + M.asOfLabel,
       '<em>' + fmtK(E.unrecovered) + '</em> written off in silence.',
       'Client portals reject ' + fmtPct(E.rejRate * 100) + ' of everything the firm submits. Only ' +
       fmtPct(E.appealed / E.rejected * 100) + ' of it gets appealed, because finding the rest costs more than most lines are worth. ' +

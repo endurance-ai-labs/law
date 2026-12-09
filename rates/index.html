@@ -117,7 +117,7 @@ function render() {
 
   document.getElementById('root').innerHTML =
     wallNotice() +
-    hero('Rates &amp; exceptions — ' + M.asOfLabel,
+    hero('Rates & exceptions — ' + M.asOfLabel,
       'The card says <em>' + fmt$(F.standardRate) + '</em>. An hour earns <em>' + fmt$(F.effectiveRate) + '</em>.',
       'The gap is ' + fmt$(F.rateLeak) + ' an hour, or ' + fmtK(F.rateLeak * F.hours) + ' a year. ' +
       'Setting next year\'s rates without modelling that gap is how firms raise the card and collect the same money.',

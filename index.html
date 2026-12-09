@@ -91,7 +91,7 @@ function render() {
   var kpis = [];
   if (money) {
     kpis.push(kpi('Revenue — trailing 12 months', fmtK(R.collected),
-      '<div class="kpi-foot">' + tie('/law/revenue/', 'Revenue &amp; Realization') + '</div>', '',
+      '<div class="kpi-foot">' + tie('/law/revenue/', 'Revenue & Realization') + '</div>', '',
       'Collected fees, trailing 12 months|Sum of collections across ' + fmtN(R.matters) + ' matters|Source: Elite 3E cash receipts|The revenue page reports the same figure — one computation, two pages'));
     kpis.push(kpi('Realization', fmtPct(R.realization * 100),
       'billing ' + fmtPct(R.billingRealization * 100) + ' × collection ' + fmtPct((R.collected / R.billed) * 100), 'green',

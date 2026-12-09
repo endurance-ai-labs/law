@@ -213,7 +213,7 @@ function render() {
 
   document.getElementById('root').innerHTML =
     wallNotice() +
-    hero('Roster &amp; utilization — ' + M.asOfLabel,
+    hero('Roster & utilization — ' + M.asOfLabel,
       'The average is <em>' + fmtPct(totalHours / totalTarget * 100) + '</em>. Almost nobody is.',
       fmtN(over.length) + ' people are above 110% of target while ' + fmtN(under.length) + ' are below 65%. ' +
       'Utilization reported as a single number is the reason both groups stay where they are.',
