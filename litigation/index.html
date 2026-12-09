@@ -183,7 +183,7 @@ function render() {
 
   document.getElementById('root').innerHTML =
     wallNotice() +
-    hero('Docket &amp; deadlines — ' + M.asOfLabel,
+    hero('Docket & deadlines — ' + M.asOfLabel,
       fmtN(unassigned.length) + ' deadlines inside 30 days with <em>nobody</em> against them.',
       'Dates are computed from the governing rule and the triggering event rather than typed into a calendar. ' +
       overdue.length + ' are already past their computed date and ' + wk.length + ' fall inside the next seven days.',

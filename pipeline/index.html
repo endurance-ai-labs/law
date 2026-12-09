@@ -196,7 +196,7 @@ function render() {
   };
 
   document.getElementById('root').innerHTML =
-    hero('Pitches &amp; pipeline — ' + M.asOfLabel,
+    hero('Pitches & pipeline — ' + M.asOfLabel,
       fmtPct(winRate * 100) + ' win rate on <em>' + fmtN(decided) + ' decisions</em>.',
       (money ? fmtK(weighted) + ' of weighted pipeline across ' + fmtN(live.length) + ' live opportunities. ' : '') +
       'Every loss carries a reason code, because losing on price and losing on capability need different responses.',
